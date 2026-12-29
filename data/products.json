@@ -1,0 +1,48 @@
+
+[
+  {
+    "id": 101,
+    "name": "HP Pavilion 15",
+    "category": "Laptop",
+    "price": 699,
+    "description": "15-inch laptop with Intel Core i5, 16GB RAM and 512GB SSD.",
+    "stock": 12,
+    "rating": 4.5
+  },
+  {
+    "id": 102,
+    "name": "Lenovo IdeaPad Slim 5",
+    "category": "Laptop",
+    "price": 799,
+    "description": "Lightweight laptop with AMD Ryzen 5, 16GB RAM and 512GB SSD.",
+    "stock": 8,
+    "rating": 4.7
+  },
+  {
+    "id": 103,
+    "name": "Samsung Galaxy S24",
+    "category": "Smartphone",
+    "price": 649,
+    "description": "Smartphone with AMOLED display and 256GB storage.",
+    "stock": 15,
+    "rating": 4.6
+  },
+  {
+    "id": 104,
+    "name": "Apple iPad 10th Generation",
+    "category": "Tablet",
+    "price": 399,
+    "description": "10.9-inch tablet with 64GB storage and Wi-Fi.",
+    "stock": 10,
+    "rating": 4.8
+  },
+  {
+    "id": 105,
+    "name": "Sony WH-1000XM5",
+    "category": "Headphones",
+    "price": 299,
+    "description": "Wireless noise-cancelling headphones.",
+    "stock": 20,
+    "rating": 4.7
+  }
+]
